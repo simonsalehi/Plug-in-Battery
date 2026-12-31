@@ -189,14 +189,14 @@ Battery power is positive when charging and negative when discharging.
 
 ## Results
 
-Costs for one year with the current default settings (profile `Pl_43`).
+Costs for one year with the current default settings (profile `Pl_43`, day-ahead prices January–December 2026).
 
 | Variant | Cost (EUR) | Savings vs. static (EUR) |
 |---------|-----------:|-------------------------:|
 | Static tariff (no battery) | 861.87 | – |
-| Dynamic tariff (no battery) | 859.59 | 2.28 |
-| Dynamic tariff with battery | 802.38 | 59.49 |
-| Dynamic tariff with battery and trading | 784.26 | 77.61 |
+| Dynamic tariff (no battery) | 905.63 | -43.76 |
+| Dynamic tariff with battery | 841.64 | 20.23 |
+| Dynamic tariff with battery and trading | 822.42 | 39.45 |
 
 ## Notes
 

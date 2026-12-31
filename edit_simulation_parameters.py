@@ -47,9 +47,9 @@ def simulation_parameters() -> SimulationParameters:
             "data/energy-charts_day_ahead/energy-charts_day_ahead_2026_7.csv",
             "data/energy-charts_day_ahead/energy-charts_day_ahead_2026_8.csv",
             "data/energy-charts_day_ahead/energy-charts_day_ahead_2026_9.csv",
-            "data/energy-charts_day_ahead/energy-charts_day_ahead_2025_10.csv",
-            "data/energy-charts_day_ahead/energy-charts_day_ahead_2025_11.csv",
-            "data/energy-charts_day_ahead/energy-charts_day_ahead_2025_12.csv",
+            "data/energy-charts_day_ahead/energy-charts_day_ahead_2026_10.csv",
+            "data/energy-charts_day_ahead/energy-charts_day_ahead_2026_11.csv",
+            "data/energy-charts_day_ahead/energy-charts_day_ahead_2026_12.csv",
         ],  # Monthly day-ahead auction prices, 15 min (Energy-Charts), chronological order
         days_training=35,  # Number of days in the training data set (max. 61 days)
         var_e_bat=2500,  # Battery capacity in Wh (1000-5000 Wh)
